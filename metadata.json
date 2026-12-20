@@ -1,0 +1,6 @@
+{
+  "name": "ARUNIKA EXPLORER",
+  "description": "Luxury adventure travel agency specializing in exclusive expeditions across the Indonesian archipelago.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
